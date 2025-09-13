@@ -1,0 +1,7 @@
+.menu-item{ display:flex; gap:12px; align-items:center; background:#fff; padding:12px; border-radius:10px; box-shadow:0 2px 6px rgba(0,0,0,0.04); }
+.mi-thumb .thumb-box{ width:72px; height:72px; display:flex; align-items:center; justify-content:center; border-radius:8px; background:linear-gradient(180deg,#ffe7a6,#ffd18b); font-weight:700; }
+.mi-body h4{ margin:0 0 6px 0; }
+.mi-desc{ margin:0 0 10px 0; color:#666; font-size:13px; }
+.mi-foot{ display:flex; align-items:center; justify-content:space-between; }
+.price{ font-weight:700; }
+.btn{ padding:8px 12px; border-radius:8px; border:none; cursor:pointer; background:#d42b1b; color:#fff; font-weight:700; }

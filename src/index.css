@@ -1,0 +1,14 @@
+:root{ --bg:#f7f7f7; }
+*{ box-sizing:border-box; }
+body{ margin:0; font-family:Inter,Segoe UI,Roboto,Arial, sans-serif; background:var(--bg); color:#222; }
+.container{ max-width:1100px; margin:0 auto; padding:0 16px; }
+.app-root{ min-height:100vh; display:flex; flex-direction:column; }
+main.container{ flex:1; padding:18px 0; }
+.footer{ text-align:center; padding:14px 0; color:#666; }
+
+
+/* small responsive tweaks */
+@media (max-width:768px){
+.cart-list{ grid-template-columns: 1fr; }
+.hero-left{ max-width:100%; }
+}

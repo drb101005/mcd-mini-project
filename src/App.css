@@ -1,0 +1,14 @@
+/* small app-wide styles */
+button{ font-family:inherit; }
+
+
+/* utility */
+.row{ display:flex; gap:12px; }
+
+
+/* ensure links look decent */
+a{ color:inherit; }
+
+
+/* small polishing for menus */
+.menu-page .menu-grid .menu-item{ min-height:96px; }

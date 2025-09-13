@@ -1,0 +1,5 @@
+.cart-item{ display:flex; flex-direction:column; gap:8px; padding:12px; background:#fff; border-radius:10px; box-shadow:0 2px 6px rgba(0,0,0,0.04); }
+.ci-main .ci-name{ font-weight:700; }
+.ci-controls{ display:flex; align-items:center; gap:12px; justify-content:space-between; }
+.ci-qty button{ padding:6px 10px; border-radius:6px; border:none; cursor:pointer; }
+.ci-remove{ background:#eee; border:none; padding:6px 10px; border-radius:6px; cursor:pointer; }

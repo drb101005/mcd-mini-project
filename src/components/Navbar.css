@@ -1,0 +1,5 @@
+.nav { background: linear-gradient(90deg,#ffcc00,#ff9a00); padding: 10px 0; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+.nav-inner { display:flex; align-items:center; justify-content:space-between; }
+.brand { font-weight:700; font-size:20px; text-decoration:none; color:#2b2b2b; }
+.brand .dot { color:#d42b1b; }
+.nav-links a{ margin-left:16px; text-decoration:none; color:#2b2b2b; font-weight:600; }

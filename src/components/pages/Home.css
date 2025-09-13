@@ -1,0 +1,9 @@
+.home .hero{ padding:28px 0; }
+.hero-left{ max-width:640px; }
+.hero h1{ margin:0 0 12px 0; font-size:28px; }
+.hero p{ margin:0 0 18px 0; color:#555; }
+.hero-actions button{ margin-right:10px; padding:10px 14px; border-radius:8px; border:none; cursor:pointer; }
+.primary{ background:#d42b1b; color:#fff; font-weight:700; }
+.ghost{ background:#fff; border:1px solid #ddd; }
+.hero-right .card{ background:linear-gradient(180deg,#fff7e6,#fff0cc); padding:16px; border-radius:12px; box-shadow:0 6px 18px rgba(0,0,0,0.06); text-align:center; }
+.big{ font-weight:800; font-size:22px; }
